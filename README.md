@@ -1,6 +1,6 @@
 ## Olá! Eu sou o Cristian.
 
-- Idade: 23.
+- Idade: 25.
 - Estudando JavaScript || API || Express/sequelize || SQLite/MongoDB.
 - Cursando Análise e Desenvolvimento de Sistemas.
 
